@@ -25,6 +25,7 @@ pub mod e2062_count_vowel_substrings_of_a_string; // 2062. Count Vowel Substring
 pub mod e2064_minimized_maximum_of_products_distributed_to_any_store; // 2064. Minimized Maximum of Products Distributed to Any Store
 pub mod e2070_most_beautiful_item_for_each_query; // 2070. Most Beautiful Item for Each Query
 pub mod e2073_time_needed_to_buy_tickets; // 2073. Time Needed to Buy Tickets
+pub mod e2074_reverse_nodes_in_even_length_groups; // 2074. Reverse Nodes in Even Length Groups
 pub mod e2078_two_furthest_houses_with_different_colors; // 2078. Two Furthest Houses With Different Colors
 pub mod e2080_range_frequency_queries; // 2080. Range Frequency Queries
 pub mod e2087_minimum_cost_homecoming_of_a_robot_in_a_grid; // 2087. Minimum Cost Homecoming of a Robot in a Grid
