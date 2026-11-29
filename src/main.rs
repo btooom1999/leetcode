@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e401_600::e430_flatten_a_multilevel_doubly_linked_list::main();
+    e1001_1200::e1171_remove_zero_sum_consecutive_nodes_from_linked_list::main();
 }

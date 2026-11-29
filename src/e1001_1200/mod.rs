@@ -71,6 +71,7 @@ pub mod e1161_maximum_level_sum_of_a_binary_tree; // 1161. Maximum Level Sum of 
 pub mod e1162_as_far_from_land_as_possible; // 1162. As Far from Land as Possible
 pub mod e1165_single_row_keyboard; // 1165. Single-Row Keyboard
 pub mod e1167_minimum_cost_to_connect_sticks; // 1167. Minimum Cost to Connect Sticks
+pub mod e1171_remove_zero_sum_consecutive_nodes_from_linked_list; // 1171. Remove Zero Sum Consecutive Nodes from Linked List
 pub mod e1177_can_make_palindrome_from_substring; // 1177. Can Make Palindrome from Substring
 pub mod e1186_maximum_subarray_sum_with_one_deletion; // 1186. Maximum Subarray Sum with One Deletion
 pub mod e1189_maximum_number_of_balloons; // 1189. Maximum Number of Balloons
