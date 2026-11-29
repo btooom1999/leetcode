@@ -23,6 +23,7 @@ pub mod e20_valid_parentheses; // 20. Valid Parentheses
 pub mod e21_merge_two_sorted_lists; // 21. Merge Two Sorted Lists
 pub mod e22_generate_parentheses; // 22. Generate Parentheses
 pub mod e24_swap_nodes_in_pairs; // 24. Swap Nodes in Pairs
+pub mod e25_reverse_nodes_in_k_group; // 25. Reverse Nodes in k-Group
 pub mod e26_remove_duplicates_from_sorted_array; // 26. Remove Duplicates from Sorted Array
 pub mod e27_remove_element; // 27. Remove Element
 pub mod e28_find_the_index_of_the_first_occurrence_in_a_string; // 28. Find the Index of the First Occurrence in a String

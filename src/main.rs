@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e2001_2200::e2074_reverse_nodes_in_even_length_groups::main();
+    e1_200::e25_reverse_nodes_in_k_group::main();
 }
