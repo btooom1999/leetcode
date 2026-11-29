@@ -22,6 +22,7 @@ pub mod e2736_maximum_sum_queries; // 2736. Maximum Sum Queries
 pub mod e2741_special_permutations; // 2741. Special Permutations
 pub mod e2749_minimum_operations_to_make_the_integer_zero; // 2749. Minimum Operations to Make the Integer Zero
 pub mod e2761_prime_pairs_with_target_sum; // 2761. Prime Pairs With Target Sum
+pub mod e2762_continuous_subarrays; // 2762. Continuous Subarrays
 pub mod e2772_apply_operations_to_make_all_array_elements_equal_to_zero; // 2772. Apply Operations to Make All Array Elements Equal to Zero
 pub mod e2779_maximum_beauty_of_an_array_after_applying_operation; // 2779. Maximum Beauty of an Array After Applying Operation
 pub mod e2780_minimum_index_of_a_valid_split; // 2780. Minimum Index of a Valid Split
