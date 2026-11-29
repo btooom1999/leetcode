@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e2601_2800::e2762_continuous_subarrays::main();
+    e2801_3000::e2944_minimum_number_of_coins_for_fruits::main();
 }
