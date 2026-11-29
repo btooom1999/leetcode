@@ -11,6 +11,7 @@ pub mod e410_split_array_largest_sum; // 410. Split Array Largest Sum
 pub mod e412_fizz_buzz; // 412. Fizz Buzz
 pub mod e413_arithmetic_slices; // 413. Arithmetic Slices
 pub mod e414_third_maximum_number; // 414. Third Maximum Number
+pub mod e415_add_strings; // 415. Add Strings
 pub mod e416_partition_equal_subset_sum; // 416. Partition Equal Subset Sum
 pub mod e417_pacific_atlantic_water_flow; // 417. Pacific Atlantic Water Flow
 pub mod e419_battleships_in_a_board; // 419. Battleships in a Board
