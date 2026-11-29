@@ -19,6 +19,7 @@ pub mod e421_maximum_xor_of_two_numbers_in_an_array; // 421. Maximum XOR of Two 
 pub mod e422_valid_word_square; // 422. Valid Word Square
 pub mod e424_longest_repeating_character_replacement; // 424. Longest Repeating Character Replacement
 pub mod e427_construct_quad_tree; // 427. Construct Quad Tree
+pub mod e430_flatten_a_multilevel_doubly_linked_list; // 430. Flatten a Multilevel Doubly Linked List
 pub mod e435_non_overlapping_intervals; // 435. Non-overlapping Intervals
 pub mod e436_find_right_interval; // 436. Find Right Interval
 pub mod e437_path_sum_iii; // 437. Path Sum III
