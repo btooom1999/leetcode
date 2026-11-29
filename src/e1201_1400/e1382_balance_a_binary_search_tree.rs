@@ -2,7 +2,7 @@ use std::rc::Rc;
 use std::cell::RefCell;
 
 #[derive(Debug)]
-pub struct TreeNode {
+struct TreeNode {
     val: i32,
     left: Option<Rc<RefCell<TreeNode>>>,
     right: Option<Rc<RefCell<TreeNode>>>,

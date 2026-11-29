@@ -31,6 +31,7 @@ pub mod e2080_range_frequency_queries; // 2080. Range Frequency Queries
 pub mod e2087_minimum_cost_homecoming_of_a_robot_in_a_grid; // 2087. Minimum Cost Homecoming of a Robot in a Grid
 pub mod e2088_count_fertile_pyramids_in_a_land; // 2088. Count Fertile Pyramids in a Land
 pub mod e2090_k_radius_subarray_averages; // 2090. K Radius Subarray Averages
+pub mod e2095_delete_the_middle_node_of_a_linked_list; // 2095. Delete the Middle Node of a Linked List
 pub mod e2096_step_by_step_directions_from_a_binary_tree_node_to_another; // 2096. Step-By-Step Directions From a Binary Tree Node to Another
 pub mod e2100_find_good_days_to_rob_the_bank; // 2100. Find Good Days to Rob the Bank
 pub mod e2103_rings_and_rods; // 2103. Rings and Rods

@@ -1,7 +1,5 @@
-use rand::Rng;
-
 #[derive(PartialEq, Eq, Clone, Debug)]
-pub struct ListNode {
+struct ListNode {
     pub val: i32,
     pub next: Option<Box<ListNode>>,
 }
