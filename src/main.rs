@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e1001_1200::e1171_remove_zero_sum_consecutive_nodes_from_linked_list::main();
+    e1201_1400::e1290_convert_binary_number_in_a_linked_list_to_integer::main();
 }
