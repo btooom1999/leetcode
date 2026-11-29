@@ -23,6 +23,7 @@ pub mod e1657_determine_if_two_strings_are_close; // 1657. Determine if Two Stri
 pub mod e1658_minimum_operations_to_reduce_x_to_zero; // 1658. Minimum Operations to Reduce X to Zero
 pub mod e1662_check_if_two_string_arrays_are_equivalent; // 1662. Check If Two String Arrays are Equivalent
 pub mod e1669_merge_in_between_linked_lists; // 1669. Merge In Between Linked Lists
+pub mod e1670_design_front_middle_back_queue; // 1670. Design Front Middle Back Queue
 pub mod e1672_richest_customer_wealth; // 1672. Richest Customer Wealth
 pub mod e1673_find_the_most_competitive_subsequence; // 1673. Find the Most Competitive Subsequence
 pub mod e1674_minimum_moves_to_make_array_complementary; // 1674. Minimum Moves to Make Array Complementary
