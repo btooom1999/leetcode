@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e3401_3600::e3589_count_prime_gap_balanced_subarrays::main();
+    e3801_4000::e3835_count_subarrays_with_cost_less_than_or_equal_to_k::main();
 }
