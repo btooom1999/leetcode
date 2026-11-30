@@ -33,6 +33,7 @@ pub mod e1476_subrectangle_queries; // 1476. Subrectangle Queries
 pub mod e1480_running_sum_of_1d_array; // 1480. Running Sum of 1d Array
 pub mod e1481_least_number_of_unique_integers_after_k_removals; // 1481. Least Number of Unique Integers after K Removals
 pub mod e1482_minimum_number_of_days_to_make_m_bouquets; // 1482. Minimum Number of Days to Make m Bouquets
+pub mod e1488_avoid_flood_in_the_city; // 1488. Avoid Flood in The City
 pub mod e1486_xor_operation_in_an_array; // 1486. XOR Operation in an Array
 pub mod e1490_clone_n_ary_tree; // 1490. Clone N-ary Tree
 pub mod e1493_longest_subarray_of_1s_after_deleting_one_element; // 1493. Longest Subarray of 1's After Deleting One Element
