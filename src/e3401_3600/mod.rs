@@ -18,7 +18,6 @@ pub mod e3548_equal_sum_grid_partition_ii; // 3548. Equal Sum Grid Partition II
 pub mod e3556_sum_of_largest_prime_substrings; // 3556. Sum of Largest Prime Substrings
 pub mod e3568_minimum_moves_to_clean_the_classroom; // 3568. Minimum Moves to Clean the Classroom
 pub mod e3572_maximize_ysum_by_picking_a_triplet_of_distinct_xvalues; // 3572. Maximize Y‑Sum by Picking a Triplet of Distinct X‑Values
-pub mod e3597_partition_string; // 3597. Partition String
 pub mod e3455_shortest_matching_substring; // 3455. Shortest Matching Substring
 pub mod e3474_lexicographically_smallest_generated_string; // 3474. Lexicographically Smallest Generated String
 pub mod e3493_properties_graph; // 3493. Properties Graph
@@ -29,3 +28,6 @@ pub mod e3532_path_existence_queries_in_a_graph_i; // 3532. Path Existence Queri
 pub mod e3537_fill_a_special_grid; // 3537. Fill a Special Grid
 pub mod e3542_minimum_operations_to_convert_all_elements_to_zero; // 3542. Minimum Operations to Convert All Elements to Zero
 pub mod e3578_count_partitions_with_max_min_difference_at_most_k; // 3578. Count Partitions With Max-Min Difference at Most K
+pub mod e3589_count_prime_gap_balanced_subarrays; // 3589. Count Prime-Gap Balanced Subarrays
+pub mod e3597_partition_string; // 3597. Partition String
+

@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e3401_3600::e3578_count_partitions_with_max_min_difference_at_most_k::main();
+    e3401_3600::e3589_count_prime_gap_balanced_subarrays::main();
 }
