@@ -24,6 +24,7 @@ pub mod e1457_pseudo_palindromic_paths_in_a_binary_tree; // 1457. Pseudo-Palindr
 pub mod e1460_make_two_arrays_equal_by_reversing_subarrays; // 1460. Make Two Arrays Equal by Reversing Subarrays
 pub mod e1461_check_if_a_string_contains_all_binary_codes_of_size_k; // 1461. Check If a String Contains All Binary Codes of Size K
 pub mod e1462_course_schedule_iv; // 1462. Course Schedule IV
+pub mod e1464_maximum_product_of_two_elements_in_an_array; // 1464. Maximum Product of Two Elements in an Array
 pub mod e1470_shuffle_the_array; // 1470. Shuffle the Array
 pub mod e1472_design_browser_history; // 1472. Design Browser History
 pub mod e1474_delete_n_nodes_after_m_nodes_of_a_linked_list; // 1474. Delete N Nodes After M Nodes of a Linked List

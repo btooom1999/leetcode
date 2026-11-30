@@ -28,6 +28,7 @@ pub mod e856_score_of_parentheses; // 856. Score of Parentheses
 pub mod e859_buddy_strings; // 859. Buddy Strings
 pub mod e860_lemonade_change; // 860. Lemonade Change
 pub mod e861_score_after_flipping_matrix; // 861. Score After Flipping Matrix
+pub mod e862_shortest_subarray_with_sum_at_least_k; // 862. Shortest Subarray with Sum at Least K
 pub mod e864_shortest_path_to_get_all_keys; // 864. Shortest Path to Get All Keys
 pub mod e867_transpose_matrix; // 867. Transpose Matrix
 pub mod e868_binary_gap; // 868. Binary Gap
