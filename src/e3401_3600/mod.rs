@@ -28,3 +28,4 @@ pub mod e3525_find_x_value_of_array_ii; // 3524. Find X Value of Array II
 pub mod e3532_path_existence_queries_in_a_graph_i; // 3532. Path Existence Queries in a Graph I
 pub mod e3537_fill_a_special_grid; // 3537. Fill a Special Grid
 pub mod e3542_minimum_operations_to_convert_all_elements_to_zero; // 3542. Minimum Operations to Convert All Elements to Zero
+pub mod e3578_count_partitions_with_max_min_difference_at_most_k; // 3578. Count Partitions With Max-Min Difference at Most K
