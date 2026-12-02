@@ -36,6 +36,7 @@ pub mod e1695_maximum_erasure_value; // 1695. Maximum Erasure Value
 pub mod e1696_jump_game_vi; // 1696. Jump Game VI
 pub mod e1700_number_of_students_unable_to_eat_lunch; // 1700. Number of Students Unable to Eat Lunch
 pub mod e1701_average_waiting_time; // 1701. Average Waiting Time
+pub mod e1705_maximum_number_of_eaten_apples; // 1705. Maximum Number of Eaten Apples
 pub mod e1706_where_will_the_ball_fall; // 1706. Where Will the Ball Fall
 pub mod e1717_maximum_score_from_removing_substrings; // 1717. Maximum Score From Removing Substrings
 pub mod e1718_construct_the_lexicographically_largest_valid_sequence; // 1718. Construct the Lexicographically Largest Valid Sequence
