@@ -51,6 +51,7 @@ pub mod e1749_maximum_absolute_sum_of_any_subarray; // 1749. Maximum Absolute Su
 pub mod e1750_minimum_length_of_string_after_deleting_similar_ends; // 1750. Minimum Length of String After Deleting Similar Ends
 pub mod e1751_maximum_number_of_events_that_can_be_attended_ii; // 1751. Maximum Number of Events That Can Be Attended II
 pub mod e1752_check_if_array_is_sorted_and_rotated; // 1752. Check if Array Is Sorted and Rotated
+pub mod e1753_maximum_score_from_removing_stones; // 1753. Maximum Score From Removing Stones
 pub mod e1754_largest_merge_of_two_strings; // 1754. Largest Merge Of Two Strings
 pub mod e1758_minimum_changes_to_make_alternating_binary_string; // 1758. Minimum Changes To Make Alternating Binary String
 pub mod e1759_count_number_of_homogenous_substrings; // 1759. Count Number of Homogenous Substrings
