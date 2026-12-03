@@ -14,6 +14,7 @@ pub mod e3036_number_of_subarrays_that_match_a_pattern_ii; // 3036. Number of Su
 pub mod e3042_count_prefix_and_suffix_pairs_i; // 3042. Count Prefix and Suffix Pairs I
 pub mod e3043_find_the_length_of_the_longest_common_prefix; // 3043. Find the Length of the Longest Common Prefix
 pub mod e3045_count_prefix_and_suffix_pairs_ii; // 3045. Count Prefix and Suffix Pairs II
+pub mod e3066_minimum_operations_to_exceed_threshold_value_ii; // 3066. Minimum Operations to Exceed Threshold Value II
 pub mod e3070_count_submatrices_with_top_left_element_and_sum_less_than_k; // 3070. Count Submatrices with Top-Left Element and Sum Less Than k
 pub mod e3079_find_the_sum_of_encrypted_integers; // 3079. Find the Sum of Encrypted Integers
 pub mod e3095_shortest_subarray_with_or_at_least_k_i; // 3095. Shortest Subarray With OR at Least K I
