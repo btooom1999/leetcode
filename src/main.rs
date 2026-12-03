@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e1801_2000::e1801_number_of_orders_in_the_backlog::main();
+    e2201_2400::e2208_minimum_operations_to_halve_array_sum::main();
 }

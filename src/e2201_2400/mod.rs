@@ -1,6 +1,7 @@
 // LeetCode 2201-2400
 
 pub mod e2206_divide_array_into_equal_pairs; // 2206. Divide Array Into Equal Pairs
+pub mod e2208_minimum_operations_to_halve_array_sum; // 2208. Minimum Operations to Halve Array Sum
 pub mod e2210_count_hills_and_valleys_in_an_array; // 2210. Count Hills and Valleys in an Array
 pub mod e2211_count_collisions_on_a_road; // 2211. Count Collisions on a Road
 pub mod e2212_maximum_points_in_an_archery_competition; // 2212. Maximum Points in an Archery Competition
