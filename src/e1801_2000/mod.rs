@@ -54,6 +54,7 @@ pub mod e1948_delete_duplicate_folders_in_system; // 1948. Delete Duplicate Fold
 pub mod e1952_three_divisors; // 1952. Three Divisors
 pub mod e1958_check_if_move_is_legal; // 1958. Check if Move is Legal
 pub mod e1960_maximum_product_of_the_length_of_two_palindromic_substrings; // 1960. Maximum Product of the Length of Two Palindromic Substrings
+pub mod e1962_remove_stones_to_minimize_the_total; // 1962. Remove Stones to Minimize the Total
 pub mod e1963_minimum_number_of_swaps_to_make_the_string_balanced; // 1963. Minimum Number of Swaps to Make the String Balanced
 pub mod e1968_array_with_elements_not_equal_to_average_of_neighbors; // 1968. Array With Elements Not Equal to Average of Neighbors
 pub mod e1970_last_day_where_you_can_still_cross; // 1970. Last Day Where You Can Still Cross
