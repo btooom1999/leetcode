@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e2201_2400::e2231_largest_number_after_digit_swaps_by_parity::main();
+    e2201_2400::e2333_minimum_sum_of_squared_difference::main();
 }
