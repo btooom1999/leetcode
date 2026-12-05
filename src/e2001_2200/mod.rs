@@ -60,6 +60,7 @@ pub mod e2154_keep_multiplying_found_values_by_two; // 2154. Keep Multiplying Fo
 pub mod e2156_find_substring_with_given_hash_value; // 2156. Find Substring With Given Hash Value
 pub mod e2160_minimum_sum_of_four_digit_number_after_splitting_digits; // 2160. Minimum Sum of Four Digit Number After Splitting Digits
 pub mod e2161_partition_array_according_to_given_pivot; // 2161. Partition Array According to Given Pivot
+pub mod e2164_sort_even_and_odd_indices_independently; // 2164. Sort Even and Odd Indices Independently
 pub mod e2169_count_operations_to_obtain_zero; // 2169. Count Operations to Obtain Zero
 pub mod e2171_removing_minimum_number_of_magic_beans; // 2171. Removing Minimum Number of Magic Beans
 pub mod e2176_count_equal_and_divisible_pairs_in_an_array; // 2176. Count Equal and Divisible Pairs in an Array
