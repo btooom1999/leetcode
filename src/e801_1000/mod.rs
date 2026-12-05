@@ -56,6 +56,7 @@ pub mod e915_partition_array_into_disjoint_intervals; // 915. Partition Array in
 pub mod e917_reverse_only_letters; // 917. Reverse Only Letters
 pub mod e918_maximum_sum_circular_subarray; // 918. Maximum Sum Circular Subarray
 pub mod e921_minimum_add_to_make_parentheses_valid; // 921. Minimum Add to Make Parentheses Valid
+pub mod e922_sort_array_by_parity_ii; // 922. Sort Array By Parity II
 pub mod e924_minimize_malware_spread; // 924. Minimize Malware Spread
 pub mod e926_flip_string_to_monotone_increasing; // 926. Flip String to Monotone Increasing
 pub mod e929_unique_email_addresses; // 929. Unique Email Addresses
