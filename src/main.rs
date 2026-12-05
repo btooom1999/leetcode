@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e1001_1200::e1005_maximum_sum_of_array_after_k_negations::main();
+    e2201_2400::e2231_largest_number_after_digit_swaps_by_parity::main();
 }

@@ -10,6 +10,7 @@ pub mod e2221_find_triangular_sum_of_an_array; // 2221. Find Triangular Sum of a
 pub mod e2223_sum_of_scores_of_built_strings; // 2223. Sum of Scores of Built Strings
 pub mod e2226_maximum_candies_allocated_to_k_children; // 2226. Maximum Candies Allocated to K Children
 pub mod e2227_encrypt_and_decrypt_strings; // 2227. Encrypt and Decrypt Strings
+pub mod e2231_largest_number_after_digit_swaps_by_parity; // 2231. Largest Number After Digit Swaps by Parity
 pub mod e2232_minimize_result_by_adding_parentheses_to_expression; // 2232. Minimize Result by Adding Parentheses to Expression
 pub mod e2233_maximum_product_after_k_increments; // 2233. Maximum Product After K Increments
 pub mod e2234_maximum_total_beauty_of_the_gardens; // 2234. Maximum Total Beauty of the Gardens
