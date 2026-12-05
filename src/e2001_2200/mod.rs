@@ -34,6 +34,7 @@ pub mod e2088_count_fertile_pyramids_in_a_land; // 2088. Count Fertile Pyramids 
 pub mod e2090_k_radius_subarray_averages; // 2090. K Radius Subarray Averages
 pub mod e2095_delete_the_middle_node_of_a_linked_list; // 2095. Delete the Middle Node of a Linked List
 pub mod e2096_step_by_step_directions_from_a_binary_tree_node_to_another; // 2096. Step-By-Step Directions From a Binary Tree Node to Another
+pub mod e2099_find_subsequence_of_length_k_with_the_largest_sum; // 2099. Find Subsequence of Length K With the Largest Sum
 pub mod e2100_find_good_days_to_rob_the_bank; // 2100. Find Good Days to Rob the Bank
 pub mod e2103_rings_and_rods; // 2103. Rings and Rods
 pub mod e2104_sum_of_subarray_ranges; // 2104. Sum of Subarray Ranges
