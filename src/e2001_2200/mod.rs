@@ -56,6 +56,7 @@ pub mod e2140_solving_questions_with_brainpower; // 2140. Solving Questions With
 pub mod e2146_k_highest_ranked_items_within_a_price_range; // 2146. K Highest Ranked Items Within a Price Range
 pub mod e2149_rearrange_array_elements_by_sign; // 2149. Rearrange Array Elements by Sign
 pub mod e2150_find_all_lonely_numbers_in_the_array; // 2150. Find All Lonely Numbers in the Array
+pub mod e2154_keep_multiplying_found_values_by_two; // 2154. Keep Multiplying Found Values by Two
 pub mod e2156_find_substring_with_given_hash_value; // 2156. Find Substring With Given Hash Value
 pub mod e2160_minimum_sum_of_four_digit_number_after_splitting_digits; // 2160. Minimum Sum of Four Digit Number After Splitting Digits
 pub mod e2161_partition_array_according_to_given_pivot; // 2161. Partition Array According to Given Pivot
