@@ -12,6 +12,7 @@ pub mod e2022_convert_1d_array_into_2d_array; // 2022. Convert 1D Array Into 2D 
 pub mod e2024_maximize_the_confusion_of_an_exam; // 2024. Maximize the Confusion of an Exam
 pub mod e2032_two_out_of_three; // 2032. Two Out of Three
 pub mod e2033_minimum_operations_to_make_a_uni_value_grid; // 2033. Minimum Operations to Make a Uni-Value Grid
+pub mod e2034_stock_price_fluctuation; // 2034. Stock Price Fluctuation
 pub mod e2037_minimum_number_of_moves_to_seat_everyone; // 2037. Minimum Number of Moves to Seat Everyone
 pub mod e2038_remove_colored_pieces_if_both_neighbors_are_the_same_color; // 2038. Remove Colored Pieces if Both Neighbors are the Same Color
 pub mod e2042_check_if_numbers_are_ascending_in_a_sentence; // 2042. Check if Numbers Are Ascending in a Sentence
