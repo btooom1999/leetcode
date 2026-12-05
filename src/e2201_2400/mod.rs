@@ -46,6 +46,7 @@ pub mod e2333_minimum_sum_of_squared_difference; // 2333. Minimum Sum of Squared
 pub mod e2335_minimum_amount_of_time_to_fill_cups; // 2335. Minimum Amount of Time to Fill Cups
 pub mod e2336_smallest_number_in_infinite_set; // 2336. Smallest Number in Infinite Set
 pub mod e2341_maximum_number_of_pairs_in_array; // 2341. Maximum Number of Pairs in Array
+pub mod e2342_max_sum_of_a_pair_with_equal_sum_of_digits; // 2342. Max Sum of a Pair With Equal Sum of Digits
 pub mod e2343_query_kth_smallest_trimmed_number; // 2343. Query Kth Smallest Trimmed Number
 pub mod e2347_best_poker_hand; // 2347. Best Poker Hand
 pub mod e2348_number_of_zero_filled_subarrays; // 2348. Number of Zero-Filled Subarrays
