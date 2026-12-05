@@ -50,6 +50,7 @@ pub mod e2342_max_sum_of_a_pair_with_equal_sum_of_digits; // 2342. Max Sum of a 
 pub mod e2343_query_kth_smallest_trimmed_number; // 2343. Query Kth Smallest Trimmed Number
 pub mod e2347_best_poker_hand; // 2347. Best Poker Hand
 pub mod e2348_number_of_zero_filled_subarrays; // 2348. Number of Zero-Filled Subarrays
+pub mod e2349_design_a_number_container_system; // 2349. Design a Number Container System
 pub mod e2351_first_letter_to_appear_twice; // 2351. First Letter to Appear Twice
 pub mod e2359_find_closest_node_to_given_two_nodes; // 2359. Find Closest Node to Given Two Nodes
 pub mod e2363_merge_similar_items; // 2363. Merge Similar Items
