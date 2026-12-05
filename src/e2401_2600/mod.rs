@@ -29,6 +29,7 @@ pub mod e2454_next_greater_element_iv; // 2454. Next Greater Element IV
 pub mod e2456_most_popular_video_creator; // 2456. Most Popular Video Creator
 pub mod e2460_apply_operations_to_an_array; // 2460. Apply Operations to an Array
 pub mod e2461_maximum_sum_of_distinct_subarrays_with_length_k; // 2461. Maximum Sum of Distinct Subarrays With Length K
+pub mod e2462_total_cost_to_hire_k_workers; // 2462. Total Cost to Hire K Workers
 pub mod e2466_count_ways_to_build_good_strings; // 2466. Count Ways To Build Good Strings
 pub mod e2467_most_profitable_path_in_a_tree; // 2467. Most Profitable Path in a Tree
 pub mod e2468_split_message_based_on_limit; // 2468. Split Message Based on Limit
