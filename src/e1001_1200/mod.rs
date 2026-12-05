@@ -4,6 +4,7 @@ pub mod e1001_grid_illumination; // 1001. Grid Illumination
 pub mod e1002_find_common_characters; // 1002. Find Common Characters
 pub mod e1003_check_if_word_is_valid_after_substitutions; // 1003. Check If Word Is Valid After Substitutions
 pub mod e1004_max_consecutive_ones_iii; // 1004. Max Consecutive Ones III
+pub mod e1005_maximum_sum_of_array_after_k_negations; // 1005. Maximize Sum Of Array After K Negations
 pub mod e1006_clumsy_factorial; // 1006. Clumsy Factorial
 pub mod e1008_construct_binary_search_tree_from_preorder_traversal; // 1008. Construct Binary Search Tree from Preorder Traversal
 pub mod e1009_complement_of_base_10_integer; // 1009. Complement of Base 10 Integer

@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e3001_3200::e3066_minimum_operations_to_exceed_threshold_value_ii::main();
+    e1001_1200::e1005_maximum_sum_of_array_after_k_negations::main();
 }
