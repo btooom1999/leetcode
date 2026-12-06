@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e2201_2400::e2290_minimum_obstacle_removal_to_reach_corner::main();
+    e1201_1400::e1293_shortest_path_in_a_grid_with_obstacles_elimination::main();
 }

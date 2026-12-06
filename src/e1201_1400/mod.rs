@@ -30,6 +30,7 @@ pub mod e1283_find_the_smallest_divisor_given_a_threshold; // 1283. Find the Sma
 pub mod e1288_remove_covered_intervals; // 1288. Remove Covered Intervals
 pub mod e1290_convert_binary_number_in_a_linked_list_to_integer; // 1290. Convert Binary Number in a Linked List to Integer
 pub mod e1292_maximum_side_length_of_a_square_with_sum_less_than_or_equal_to_threshold; // 1292. Maximum Side Length of a Square with Sum Less than or Equal to Threshold
+pub mod e1293_shortest_path_in_a_grid_with_obstacles_elimination; // 1293. Shortest Path in a Grid with Obstacles Elimination
 pub mod e1296_divide_array_in_sets_of_k_consecutive_numbers; // 1296. Divide Array in Sets of K Consecutive Numbers
 pub mod e1298_maximum_candies_you_can_get_from_boxes; // 1298. Maximum Candies You Can Get from Boxes
 pub mod e1299_replace_elements_with_greatest_element_on_right_side; // 1299. Replace Elements with Greatest Element on Right Side
