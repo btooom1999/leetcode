@@ -57,6 +57,7 @@ pub mod e1358_number_of_substrings_containing_all_three_characters; // 1358. Num
 pub mod e1361_validate_binary_tree_nodes; // 1361. Validate Binary Tree Nodes
 pub mod e1362_closest_divisors; // 1362. Closest Divisors
 pub mod e1367_linked_list_in_binary_tree; // 1367. Linked List in Binary Tree
+pub mod e1368_minimum_cost_to_make_at_least_one_valid_path_in_a_grid; // 1368. Minimum Cost to Make at Least One Valid Path in a Grid
 pub mod e1371_find_the_longest_substring_containing_vowels_in_even_counts; // 1371. Find the Longest Substring Containing Vowels in Even Counts
 pub mod e1375_number_of_times_binary_string_is_prefix_aligned; // 1375. Number of Times Binary String Is Prefix-Aligned
 pub mod e1376_time_needed_to_inform_all_employees; // 1376. Time Needed to Inform All Employees
