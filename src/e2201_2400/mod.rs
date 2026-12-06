@@ -30,6 +30,7 @@ pub mod e2283_check_if_number_has_equal_digit_count_and_digit_value; // 2283. Ch
 pub mod e2284_sender_with_largest_word_count; // 2284. Sender With Largest Word Count
 pub mod e2285_maximum_total_importance_of_roads; // 2285. Maximum Total Importance of Roads
 pub mod e2289_steps_to_make_array_non_decreasing; // 2289. Steps to Make Array Non-decreasing
+pub mod e2290_minimum_obstacle_removal_to_reach_corner; // 2290. Minimum Obstacle Removal to Reach Corner
 pub mod e2293_min_max_game; // 2293. Min Max Game
 pub mod e2294_partition_array_such_that_maximum_difference_is_k; // 2294. Partition Array Such That Maximum Difference Is K
 pub mod e2300_successful_pairs_of_spells_and_potions; // 2300. Successful Pairs of Spells and Potions

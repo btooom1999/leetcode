@@ -42,6 +42,7 @@ pub mod e2490_circular_sentence; // 2490. Circular Sentence
 pub mod e2491_divide_players_into_teams_of_equal_skill; // 2491. Divide Players Into Teams of Equal Skill
 pub mod e2492_minimum_score_of_a_path_between_two_cities; // 2492. Minimum Score of a Path Between Two Cities
 pub mod e2496_maximum_value_of_a_string_in_an_array; // 2496. Maximum Value of a String in an Array
+pub mod e2497_maximum_star_sum_of_a_graph; // 2497. Maximum Star Sum of a Graph
 pub mod e2503_maximum_number_of_points_from_grid_queries; // 2503. Maximum Number of Points From Grid Queries
 pub mod e2506_count_pairs_of_similar_strings; // 2506. Count Pairs Of Similar Strings
 pub mod e2507_smallest_value_after_replacing_with_sum_of_prime_factors; // 2507. Smallest Value After Replacing With Sum of Prime Factors

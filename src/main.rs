@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e2401_2600::e2462_total_cost_to_hire_k_workers::main();
+    e2201_2400::e2290_minimum_obstacle_removal_to_reach_corner::main();
 }
