@@ -33,6 +33,7 @@ pub mod e2289_steps_to_make_array_non_decreasing; // 2289. Steps to Make Array N
 pub mod e2290_minimum_obstacle_removal_to_reach_corner; // 2290. Minimum Obstacle Removal to Reach Corner
 pub mod e2293_min_max_game; // 2293. Min Max Game
 pub mod e2294_partition_array_such_that_maximum_difference_is_k; // 2294. Partition Array Such That Maximum Difference Is K
+pub mod e2295_replace_elements_in_an_array; // 2295. Replace Elements in an Array
 pub mod e2300_successful_pairs_of_spells_and_potions; // 2300. Successful Pairs of Spells and Potions
 pub mod e2301_match_substring_after_replacement; // 2301. Match Substring After Replacement
 pub mod e2305_fair_distribution_of_cookies; // 2305. Fair Distribution of Cookies

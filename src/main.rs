@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e2401_2600::e2556_disconnect_path_in_a_binary_matrix_by_at_most_one_flip::main();
+    e2201_2400::e2295_replace_elements_in_an_array::main();
 }
