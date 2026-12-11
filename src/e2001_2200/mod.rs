@@ -72,6 +72,7 @@ pub mod e2186_minimum_number_of_steps_to_make_two_strings_anagram_ii; // 2186. M
 pub mod e2187_minimum_time_to_complete_trips; // 2187. Minimum Time to Complete Trips
 pub mod e2192_all_ancestors_of_a_node_in_a_directed_acyclic_graph; // 2192. All Ancestors of a Node in a Directed Acyclic Graph
 pub mod e2194_cells_in_a_range_on_an_excel_sheet; // 2194. Cells in a Range on an Excel Sheet
+pub mod e2195_append_k_integers_with_minimal_sum; // 2195. Append K Integers With Minimal Sum
 pub mod e2196_create_binary_tree_from_descriptions; // 2196. Create Binary Tree From Descriptions
 pub mod e2197_replace_non_coprime_numbers_in_array; // 2197. Replace Non-Coprime Numbers in Array
 pub mod e2200_find_all_k_distant_indices_in_an_array; // 2200. Find All K-Distant Indices in an Array

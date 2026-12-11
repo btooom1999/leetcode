@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e2201_2400::e2295_replace_elements_in_an_array::main();
+    e2001_2200::e2195_append_k_integers_with_minimal_sum::main();
 }
