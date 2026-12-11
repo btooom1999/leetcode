@@ -16,6 +16,10 @@ fn min_cost(grid: Vec<Vec<i32>>) -> i32 {
     };
 
     while let Some((i, j, cost)) = q.pop_front() {
+        if cost != costs[i][j] || (i == m-1 && j == n-1) {
+            continue;
+        }
+
         for direct in [(0,1), (0,-1), (1,0), (-1,0)] {
             let ni = if direct.0 >= 0 { i + direct.0 as usize } else { i.wrapping_sub(1) };
             let nj = if direct.1 >= 0 { j + direct.1 as usize } else { j.wrapping_sub(1) };
