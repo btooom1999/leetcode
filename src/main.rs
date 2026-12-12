@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e1601_1800::e1791_find_center_of_star_graph::main();
+    e2401_2600::e2497_maximum_star_sum_of_a_graph::main();
 }
