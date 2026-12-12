@@ -76,6 +76,7 @@ pub mod e2578_split_with_minimum_sum; // 2578. Split With Minimum Sum
 pub mod e2583_kth_largest_sum_in_a_binary_tree; // 2583. Kth Largest Sum in a Binary Tree
 pub mod e2588_count_the_number_of_beautiful_subarrays; // 2588. Count the Number of Beautiful Subarrays
 pub mod e2591_distribute_money_to_maximum_children; // 2591. Distribute Money to Maximum Children
+pub mod e2593_find_score_of_an_array_after_marking_all_elements; // 2593. Find Score of an Array After Marking All Elements
 pub mod e2594_minimum_time_to_repair_cars; // 2594. Minimum Time to Repair Cars
 pub mod e2595_number_of_even_and_odd_bits; // 2595. Number of Even and Odd Bits
 pub mod e2597_the_number_of_beautiful_subsets; // 2597. The Number of Beautiful Subsets
