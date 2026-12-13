@@ -12,6 +12,7 @@ pub mod e2657_find_the_prefix_common_array_of_two_arrays; // 2657. Find the Pref
 pub mod e2658_maximum_number_of_fish_in_a_grid; // 2658. Maximum Number of Fish in a Grid
 pub mod e2662_minimum_cost_of_a_path_with_special_roads; // 2662. Minimum Cost of a Path With Special Roads
 pub mod e2678_number_of_senior_citizens; // 2678. Number of Senior Citizens
+pub mod e2679_sum_in_a_matrix; // 2679. Sum in a Matrix
 pub mod e2680_maximum_or; // 2680. Maximum OR
 pub mod e2683_neighboring_bitwise_xor; // 2683. Neighboring Bitwise XOR
 pub mod e2685_count_the_number_of_complete_components; // 2685. Count the Number of Complete Components
