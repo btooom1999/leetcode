@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e2401_2600::e2593_find_score_of_an_array_after_marking_all_elements::main();
+    e2201_2400::e2352_equal_row_and_column_pairs::main();
 }

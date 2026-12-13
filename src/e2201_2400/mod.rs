@@ -54,6 +54,7 @@ pub mod e2347_best_poker_hand; // 2347. Best Poker Hand
 pub mod e2348_number_of_zero_filled_subarrays; // 2348. Number of Zero-Filled Subarrays
 pub mod e2349_design_a_number_container_system; // 2349. Design a Number Container System
 pub mod e2351_first_letter_to_appear_twice; // 2351. First Letter to Appear Twice
+pub mod e2352_equal_row_and_column_pairs; // 2352. Equal Row and Column Pairs
 pub mod e2353_design_a_food_rating_system; // 2353. Design a Food Rating System
 pub mod e2357_make_array_zero_by_subtracting_equal_amounts; // 2357. Make Array Zero by Subtracting Equal Amounts
 pub mod e2359_find_closest_node_to_given_two_nodes; // 2359. Find Closest Node to Given Two Nodes
