@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e2601_2800::e2611_mice_and_cheese::main();
+    e2601_2800::e2662_minimum_cost_of_a_path_with_special_roads::main();
 }

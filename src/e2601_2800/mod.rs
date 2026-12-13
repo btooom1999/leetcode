@@ -10,6 +10,7 @@ pub mod e2639_find_the_width_of_columns_of_a_grid; // 2639. Find the Width of Co
 pub mod e2641_cousins_in_binary_tree_ii; // 2641. Cousins in Binary Tree II
 pub mod e2657_find_the_prefix_common_array_of_two_arrays; // 2657. Find the Prefix Common Array of Two Arrays
 pub mod e2658_maximum_number_of_fish_in_a_grid; // 2658. Maximum Number of Fish in a Grid
+pub mod e2662_minimum_cost_of_a_path_with_special_roads; // 2662. Minimum Cost of a Path With Special Roads
 pub mod e2678_number_of_senior_citizens; // 2678. Number of Senior Citizens
 pub mod e2680_maximum_or; // 2680. Maximum OR
 pub mod e2683_neighboring_bitwise_xor; // 2683. Neighboring Bitwise XOR
