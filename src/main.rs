@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e2201_2400::e2352_equal_row_and_column_pairs::main();
+    e2601_2800::e2611_mice_and_cheese::main();
 }
