@@ -35,6 +35,7 @@ pub mod e2958_length_of_longest_subarray_with_at_most_k_frequency; // 2958. Leng
 pub mod e2962_count_subarrays_where_max_element_appears_at_least_k_times; // 2962. Count Subarrays Where Max Element Appears at Least K Times
 pub mod e2965_find_missing_and_repeated_values; // 2965. Find Missing and Repeated Values
 pub mod e2967_minimum_cost_to_make_array_equalindromic; // 2967. Minimum Cost to Make Array Equalindromic
+pub mod e2974_minimum_number_game; // 2974. Minimum Number Game
 pub mod e2980_check_if_bitwise_or_has_trailing_zeros; // 2980. Check if Bitwise OR Has Trailing Zeros
 pub mod e2981_find_longest_special_substring_that_occurs_thrice_i; // 2981. Find Longest Special Substring That Occurs Thrice I
 pub mod e2982_find_longest_special_substring_that_occurs_thrice_ii; // 2982. Find Longest Special Substring That Occurs Thrice II
