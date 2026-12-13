@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e2601_2800::e2662_minimum_cost_of_a_path_with_special_roads::main();
+    e3001_3200::e3080_mark_elements_on_array_by_performing_queries::main();
 }
