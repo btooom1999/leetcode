@@ -9,6 +9,7 @@ pub mod e1829_maximum_xor_for_each_query; // 1829. Maximum XOR for Each Query
 pub mod e1834_single_threaded_cpu; // 1834. Single-Threaded CPU
 pub mod e1838_frequency_of_the_most_frequent_element; // 1838. Frequency of the Most Frequent Element
 pub mod e1839_longest_substring_of_all_vowels_in_order; // 1839. Longest Substring Of All Vowels in Order
+pub mod e1844_replace_all_digits_with_characters; // 1844. Replace All Digits with Characters
 pub mod e1845_seat_reservation_manager; // 1845. Seat Reservation Manager
 pub mod e1846_maximum_element_after_decreasing_and_rearranging; // 1846. Maximum Element After Decreasing and Rearranging
 pub mod e1849_splitting_a_string_into_descending_consecutive_values; // 1849. Splitting a String Into Descending Consecutive Values
