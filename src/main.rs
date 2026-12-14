@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e2601_2800::e2734_lexicographically_smallest_string_after_substring_operation::main();
+    e801_1000::e848_shifting_letters::main();
 }
