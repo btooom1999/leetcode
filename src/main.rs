@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e3001_3200::e3081_replace_question_marks_in_string_to_minimize_its_value::main();
+    e2601_2800::e2734_lexicographically_smallest_string_after_substring_operation::main();
 }
