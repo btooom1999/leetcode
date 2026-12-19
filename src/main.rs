@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e3001_3200::e3092_most_frequent_ids::main();
+    e3001_3200::e3170_lexicographically_minimum_string_after_removing_stars::main();
 }
