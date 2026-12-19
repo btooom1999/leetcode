@@ -19,8 +19,9 @@ pub mod e3070_count_submatrices_with_top_left_element_and_sum_less_than_k; // 30
 pub mod e3079_find_the_sum_of_encrypted_integers; // 3079. Find the Sum of Encrypted Integers
 pub mod e3080_mark_elements_on_array_by_performing_queries; // 3080. Mark Elements on Array by Performing Queries
 pub mod e3081_replace_question_marks_in_string_to_minimize_its_value; // 3081. Replace Question Marks in String to Minimize Its Value
-pub mod e3095_shortest_subarray_with_or_at_least_k_i; // 3095. Shortest Subarray With OR at Least K I
+pub mod e3092_most_frequent_ids; // 3092. Most Frequent IDs
 pub mod e3093_longest_common_suffix_queries; // 3093. Longest Common Suffix Queries
+pub mod e3095_shortest_subarray_with_or_at_least_k_i; // 3095. Shortest Subarray With OR at Least K I
 pub mod e3097_shortest_subarray_with_or_at_least_k_ii; // 3097. Shortest Subarray With OR at Least K II
 pub mod e3105_longest_strictly_increasing_or_strictly_decreasing_subarray; // 3105. Longest Strictly Increasing or Strictly Decreasing Subarray
 pub mod e3110_score_of_a_string; // 3110. Score of a String
