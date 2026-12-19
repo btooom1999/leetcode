@@ -67,6 +67,7 @@ pub mod e2370_longest_ideal_subsequence; // 2370. Longest Ideal Subsequence
 pub mod e2375_construct_smallest_number_from_di_string; // 2375. Construct Smallest Number From DI String
 pub mod e2379_minimum_recolors_to_get_k_consecutive_black_blocks; // 2379. Minimum Recolors to Get K Consecutive Black Blocks
 pub mod e2380_time_needed_to_rearrange_a_binary_string; // 2380. Time Needed to Rearrange a Binary String
+pub mod e2381_shifting_letters_ii; // 2381. Shifting Letters II
 pub mod e2384_largest_palindromic_number; // 2384. Largest Palindromic Number
 pub mod e2389_longest_subsequence_with_limited_sum; // 2389. Longest Subsequence With Limited Sum
 pub mod e2390_removing_stars_from_a_string; // 2390. Removing Stars From a String
