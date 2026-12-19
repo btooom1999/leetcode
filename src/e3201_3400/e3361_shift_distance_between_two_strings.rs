@@ -1,30 +1,19 @@
 fn shift_distance(s: String, t: String, next_cost: Vec<i32>, previous_cost: Vec<i32>) -> i64 {
+    let mut forward = [0; 53];
+    let mut backward = [0; 53];
+
+    for i in 0..52 {
+        forward[i+1] = forward[i] + next_cost[i%26] as i64;
+        backward[i+1] = backward[i] + previous_cost[(i+1)%26] as i64;
+    }
+
     let mut res = 0;
-
     for (c1, c2) in s.chars().zip(t.chars()) {
-        if c1 != c2 {
-            let mut cost1 = 0;
-            let mut curr = c1;
-            while curr != c2 {
-                cost1 += next_cost[(curr as u8 - b'a') as usize] as i64;
-                curr = (curr as u8 + 1) as char;
-                if curr > 'z' {
-                    curr = 'a';
-                }
-            }
+        let (x, y) = ((c1 as u8 - b'a') as usize, (c2 as u8 - b'a') as usize);
 
-            let mut cost2 = 0;
-            curr = c1;
-            while curr != c2 {
-                cost2 += previous_cost[(curr as u8 - b'a') as usize] as i64;
-                curr = (curr as u8 - 1) as char;
-                if curr < 'a' {
-                    curr = 'z';
-                }
-            }
-
-            res += cost1.min(cost2);
-        }
+        let a = forward[y + if y < x { 26 } else { 0 } ] - forward[x];
+        let b = backward[x + if x < y { 26 } else { 0 }] - backward[y];
+        res += a.min(b);
     }
 
     res
