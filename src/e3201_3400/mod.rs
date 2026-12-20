@@ -8,6 +8,7 @@ pub mod e3217_delete_nodes_from_linked_list_present_in_array; // 3217. Delete No
 pub mod e3222_find_the_winning_player_in_coin_game; // 3222. Find the Winning Player in Coin Game
 pub mod e3223_minimum_length_of_string_after_operations; // 3223. Minimum Length of String After Operations
 pub mod e3226_number_of_bit_changes_to_make_two_integers_equal; // 3226. Number of Bit Changes to Make Two Integers Equal
+pub mod e3229_minimum_operations_to_make_array_equal_to_target; // 3229. Minimum Operations to Make Array Equal to Target
 pub mod e3233_find_the_count_of_numbers_which_are_not_special; // 3233. Find the Count of Numbers Which Are Not Special
 pub mod e3238_find_the_number_of_winning_players; // 3238. Find the Number of Winning Players
 pub mod e3243_shortest_distance_after_road_addition_queries_i; // 3243. Shortest Distance After Road Addition Queries I
@@ -19,7 +20,7 @@ pub mod e3275_k_th_nearest_obstacle_queries; // 3275. K-th Nearest Obstacle Quer
 pub mod e3286_find_a_safe_walk_through_a_grid; // 3286. Find a Safe Walk Through a Grid
 pub mod e3291_minimum_number_of_valid_strings_to_form_target_i; // 3291. Minimum Number of Valid Strings to Form Target I
 pub mod e3292_minimum_number_of_valid_strings_to_form_target_ii; // 3292. Minimum Number of Valid Strings to Form Target II
-pub mod e3229_minimum_operations_to_make_array_equal_to_target; // 3229. Minimum Operations to Make Array Equal to Target
+pub mod e3296_minimum_number_of_seconds_to_make_mountain_height_zero; // 3296. Minimum Number of Seconds to Make Mountain Height Zero
 pub mod e3303_find_the_occurrence_of_first_almost_equal_substring; // 3303. Find the Occurrence of First Almost Equal Substring
 pub mod e3305_count_of_substrings_containing_every_vowel_and_k_consonants_i; // 3305. Count of Substrings Containing Every Vowel and K Consonants I
 pub mod e3306_count_of_substrings_containing_every_vowel_and_k_consonants_ii; // 3306. Count of Substrings Containing Every Vowel and K Consonants II
