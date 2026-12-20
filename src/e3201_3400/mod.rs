@@ -28,6 +28,7 @@ pub mod e3309_maximum_possible_number_by_binary_concatenation; // 3309. Maximum 
 pub mod e3314_construct_the_minimum_bitwise_array_i; // 3314. Construct the Minimum Bitwise Array I
 pub mod e3318_find_x_sum_of_all_k_long_subarrays_i; // 3318. Find X-Sum of All K-Long Subarrays I
 pub mod e3319_k_th_largest_perfect_subtree_size_in_binary_tree; // 3319. K-th Largest Perfect Subtree Size in Binary Tree
+pub mod e3321_find_x_sum_of_all_k_long_subarrays_ii; // 3321. Find X-Sum of All K-Long Subarrays II
 pub mod e3326_minimum_division_operations_to_make_array_non_decreasing; // 3326. Minimum Division Operations to Make Array Non Decreasing
 pub mod e3327_check_if_dfs_strings_are_palindromes; // 3327. Check if DFS Strings Are Palindromes
 pub mod e3340_check_balanced_string; // 3340. Check Balanced String
