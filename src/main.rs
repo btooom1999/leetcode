@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e3201_3400::e3318_find_x_sum_of_all_k_long_subarrays_i::main();
+    e3201_3400::e3341_find_minimum_time_to_reach_last_room_i::main();
 }

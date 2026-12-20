@@ -32,6 +32,7 @@ pub mod e3321_find_x_sum_of_all_k_long_subarrays_ii; // 3321. Find X-Sum of All 
 pub mod e3326_minimum_division_operations_to_make_array_non_decreasing; // 3326. Minimum Division Operations to Make Array Non Decreasing
 pub mod e3327_check_if_dfs_strings_are_palindromes; // 3327. Check if DFS Strings Are Palindromes
 pub mod e3340_check_balanced_string; // 3340. Check Balanced String
+pub mod e3341_find_minimum_time_to_reach_last_room_i; // 3341. Find Minimum Time to Reach Last Room I
 pub mod e3355_zero_array_transformation_i; // 3355. Zero Array Transformation I
 pub mod e3356_zero_array_transformation_ii; // 3356. Zero Array Transformation II
 pub mod e3361_shift_distance_between_two_strings; // 3361. Shift Distance Between Two Strings
