@@ -26,6 +26,7 @@ pub mod e3305_count_of_substrings_containing_every_vowel_and_k_consonants_i; // 
 pub mod e3306_count_of_substrings_containing_every_vowel_and_k_consonants_ii; // 3306. Count of Substrings Containing Every Vowel and K Consonants II
 pub mod e3309_maximum_possible_number_by_binary_concatenation; // 3309. Maximum Possible Number by Binary Concatenation
 pub mod e3314_construct_the_minimum_bitwise_array_i; // 3314. Construct the Minimum Bitwise Array I
+pub mod e3318_find_x_sum_of_all_k_long_subarrays_i; // 3318. Find X-Sum of All K-Long Subarrays I
 pub mod e3319_k_th_largest_perfect_subtree_size_in_binary_tree; // 3319. K-th Largest Perfect Subtree Size in Binary Tree
 pub mod e3326_minimum_division_operations_to_make_array_non_decreasing; // 3326. Minimum Division Operations to Make Array Non Decreasing
 pub mod e3327_check_if_dfs_strings_are_palindromes; // 3327. Check if DFS Strings Are Palindromes

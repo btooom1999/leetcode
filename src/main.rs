@@ -25,5 +25,5 @@ mod e3801_4000;
 mod e4001_e4200;
 
 fn main() {
-    e3201_3400::e3296_minimum_number_of_seconds_to_make_mountain_height_zero::main();
+    e3201_3400::e3318_find_x_sum_of_all_k_long_subarrays_i::main();
 }
